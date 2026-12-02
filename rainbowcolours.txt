@@ -1,3 +1,4 @@
 red is the 1st rainbow colour
 orange is  the second colour of the rainbow
-
+yellow is the 3rd colour of the rainbow
+ 
